@@ -31,14 +31,3 @@ A Streamlit-based web application that allows users to upload PDF documents and 
 
 ### Quiz Results
 <img width="1906" height="866" alt="Screenshot 2025-09-30 141227" src="https://github.com/user-attachments/assets/f8d5ded8-547c-4e32-97cc-fc7cab5bed34" />
-
-## 🛠️ Installation
-
-### Prerequisites
-- Python 3.8 or higher
-- pip (Python package manager)
-
-### Step 1: Clone the Repository
-```bash
-git clone https://github.com/yourusername/pdf-qa-quiz-generator.git
-cd pdf-qa-quiz-generator
